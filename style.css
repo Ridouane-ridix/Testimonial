@@ -1,0 +1,384 @@
+/* Reset global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, ans-serif;
+}
+
+/* Couleurs pour les gradients */
+:root {
+    --gradient-top: linear-gradient(to right,
+            #ff6b6b,
+            #4ecdc4,
+            #45b7d1,
+            #f9ca24,
+            #a55eea,
+            #26de81);
+    --height-border-left: 5px;
+    --height-border-top: 5px;
+}
+
+/* Body et header */
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) no-repeat;
+    min-width: 1440px;
+
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 3rem 0 0 0;
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Container des cartes */
+.card {
+    display: flex;
+    height: auto;
+
+    justify-self: center;
+    flex-direction: column;
+    padding: 8rem;
+    padding-top: 3rem;
+}
+
+.section-1 {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+/* Toutes les cartes */
+.Kina,
+.Brah,
+.Yacouba,
+.Djingaray,
+.haou,
+.maryam,
+.yacouba2 {
+    position: relative;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.Kina:hover,
+.Brah:hover,
+.Yacouba:hover,
+.Djingaray:hover,
+.haou:hover,
+.maryam:hover,
+.yacouba2:hover {
+    transition: transform 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Bordure gauche gradient par carte */
+.Kina::before,
+.Brah::before,
+.Yacouba::before,
+.Djingaray::before,
+.haou::before,
+.maryam::before,
+.yacouba2::before {
+    content: "";
+    position: absolute;
+    top: 0px;
+    left: -4px;
+    right: 0px;
+    bottom: 0px;
+    border-radius: inherit;
+    z-index: -1;
+
+}
+
+.Kina::before {
+    background: linear-gradient(to bottom, #ff6b6b, #ff8787);
+}
+
+.Brah::before {
+    background: linear-gradient(to bottom, #4ecdc4, #3ebaa4);
+}
+
+.yacouba2::before {
+    background: linear-gradient(to bottom, #4ecdc4, #3ebaa4);
+}
+
+.Yacouba::before {
+    background: linear-gradient(to bottom, #f9ca24, #f7b731);
+}
+
+.Djingaray::before {
+    background: linear-gradient(to bottom, #45b7d1, #2e96aa);
+}
+
+.haou::before {
+    background: linear-gradient(to bottom, #26de81, #1fb864);
+}
+
+.maryam::before {
+    background: linear-gradient(to bottom, #a55eea, #914dd1);
+}
+
+/* Bordure top gradient pour toutes les cartes */
+.Kina::after,
+.Brah::after,
+.Yacouba::after,
+.Djingaray::after,
+.haou::after,
+.maryam::after,
+.yacouba2::after {
+    content: "";
+    position: absolute;
+    top: -4px;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    border-radius: inherit;
+    z-index: -1;
+    background: var(--gradient-top);
+
+}
+
+.yacouba2 {
+    background-color: white;
+    width: 30%;
+    height: 10em;
+    padding: 20px;
+    display: flex;
+    position: relative;
+    border-radius: 10px;
+}
+
+.Djingaray,
+.Yacouba {
+    width: 372px;
+    height: 240px;
+
+}
+
+.Kina,
+.maryam {
+    max-width: 780px;
+    height: 240px;
+
+}
+
+.p {
+    line-height: 20px;
+    padding: 1rem;
+    padding-top: 1rem;
+    color: #666;
+
+}
+
+.Brah,
+.haou {
+    width: 386.45px;
+    height: 240px;
+    margin-left: 2rem;
+}
+
+.Brah .p {
+    padding: 1rem;
+    width: 20rem;
+}
+
+.haou .p {
+    padding: 1rem;
+    width: 20rem;
+}
+
+.text-pers {
+    margin-left: 1rem;
+}
+
+.text-pers p {
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.pers {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.div-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.div-text img {
+    border-radius: 50%;
+    background-color: aliceblue;
+    border: solid #f0f0f0;
+    width: 4rem;
+}
+
+.section2 {
+    display: flex;
+    justify-content: space-between;
+    width: 780px;
+    margin-bottom: 2rem;
+}
+
+.section1-2 {
+    display: flex;
+    justify-content: space-between;
+    height: 800px;
+}
+
+.section3 {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+    body {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) no-repeat;
+        min-width: 768px;
+    }
+
+    .card {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        height: auto;
+        padding: 0;
+        padding: 3rem 1rem 1rem 1rem;
+
+    }
+
+    .section-1,
+    .section1-2,
+    .section2,
+    .section3 {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .Brah,
+    .Djingaray,
+    .Yacouba,
+    .haou,
+    .Kina,
+    .maryam {
+        max-width: 100%;
+        width: 100%;
+        margin: 0;
+    }
+
+    .section-1 .Kina {
+        margin-bottom: 1rem;
+    }
+
+    .Djingaray {
+        margin-top: -2rem;
+        margin-bottom: 1rem;
+    }
+
+    .maryam {
+        margin-top: -2rem;
+        margin-bottom: 1rem;
+    }
+
+    .yacouba2 {
+        width: 100%;
+        margin-top: -2rem;
+    }
+}
+
+@media (max-width: 425px) {
+    body {
+        min-width: 425px;
+    }
+
+    .pers,
+    .div-text {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+
+    }
+
+    .text-pers {
+        justify-content: center;
+        text-align: center;
+        margin: 1rem;
+    }
+
+    .Brah,
+    .Djingaray,
+    .Yacouba,
+    .haou,
+    .Kina,
+    .maryam {
+        height: auto;
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 375px) {
+    body {
+        min-width: 375px;
+    }
+}
+
+@media (max-width: 320px) {
+    body {
+        min-width: 100vw;
+    }
+
+    .card {
+        max-width: none;
+        padding: 0;
+    }
+
+    .Brah,
+    .Djingaray,
+    .Yacouba,
+    .haou,
+    .Kina,
+    .maryam {
+        height: 387.5px;
+        padding: 1rem;
+        width: 300px;
+        justify-content: center;
+        align-items: center;
+        text-align: start;
+        padding: 0px;
+    }
+
+    header {
+        margin-bottom: 3rem;
+    }
+
+    .Brah .p {
+        width: auto;
+    }
+
+    .haou .p {
+        width: auto;
+    }
+
+}
