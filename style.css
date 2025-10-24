@@ -432,16 +432,31 @@ margin-bottom: 2rem;
     body {
         min-width: 375px;
     }
+        .card {
+            width: 340px;
+    
+        }
 }
 
 @media (max-width: 320px) {
     body {
         min-width: 320px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    header{
+        width: 300px;
+    }
+    main{
+        display: flex;
+        justify-content: center;
+        align-items: center;
     }
 
     .card {
-      
-        padding: 1rem;
+      width: 300px;
+
     }
 
     .Brah,
