@@ -49,7 +49,6 @@ header p {
 .card {
     display: flex;
     height: auto;
-
     justify-self: center;
     flex-direction: column;
     padding: 8rem;
@@ -253,6 +252,97 @@ header p {
     margin-bottom: 2rem;
 }
 
+
+@media (max-width: 1024px) {
+body {
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) no-repeat;
+min-width: 1024px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+
+.card {
+width: 100%;
+height: auto;
+padding: 0;
+padding: 3rem 1rem 1rem 1rem;
+
+}
+
+i {
+font-size: 12px;
+}
+.yacouba2 {
+background-color: white;
+width: 30%;
+height: 10em;
+padding: 20px;
+display: flex;
+position: relative;
+border-radius: 10px;
+}
+
+.Djingaray,
+.Yacouba {
+width: 280px;
+height: 240px;
+padding-top: 1rem;
+
+}
+
+.Kina,
+.maryam {
+max-width: 780px;
+height: 240px;
+padding-top: 1rem;
+
+}
+
+.p {
+line-height: 20px;
+padding: 1rem;
+padding-top: 1rem;
+color: #666;
+
+}
+
+.Brah,
+.haou {
+width: 386.45px;
+height: 240px;
+margin-left: 2rem;
+padding-top: 1rem;
+}
+.section2 {
+display: flex;
+justify-content: space-between;
+width: 600px;
+margin-bottom: 2rem;
+}
+
+.section1-2 {
+display: flex;
+justify-content: space-between;
+height: 800px;
+}
+
+.section3 {
+display: flex;
+justify-content: space-between;
+margin-bottom: 2rem;   
+
+}
+
+.div-text img{
+    width: 50px;
+}
+.div-text h2 {
+   font-size: 20px;
+}
+}
+
 @media (max-width: 768px) {
     body {
         background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) no-repeat;
@@ -346,12 +436,12 @@ header p {
 
 @media (max-width: 320px) {
     body {
-        min-width: 100vw;
+        min-width: 320px;
     }
 
     .card {
-        max-width: none;
-        padding: 0;
+      
+        padding: 1rem;
     }
 
     .Brah,
@@ -360,7 +450,7 @@ header p {
     .haou,
     .Kina,
     .maryam {
-        height: 387.5px;
+        height: 340.5px;
         padding: 1rem;
         width: 300px;
         justify-content: center;
@@ -379,6 +469,9 @@ header p {
 
     .haou .p {
         width: auto;
+    }
+    .div-text{
+        margin-top: 1rem;
     }
 
 }
